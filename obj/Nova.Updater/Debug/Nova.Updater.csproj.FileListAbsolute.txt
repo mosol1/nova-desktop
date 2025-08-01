@@ -1,0 +1,15 @@
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.Updater.exe
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.Updater.deps.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.Updater.runtimeconfig.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.Updater.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.Updater.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\Nova.Updater.csproj.AssemblyReference.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\Nova.Updater.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\Nova.Updater.csproj.CoreCompileInputs.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\Nova.Updater.sourcelink.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\Nova.Upd.C4400EEA.Up2Date
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\Nova.Updater.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\refint\Nova.Updater.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\Nova.Updater.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\Nova.Updater.genruntimeconfig.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Updater\Debug\ref\Nova.Updater.dll

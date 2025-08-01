@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\nova-cleaner]
+@="URL:Nova Cleaner Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\nova-cleaner\DefaultIcon]
+@="\"C:\\Program Files\\Nova\\Nova Cleaner\\nova-cleaner.exe\",0"
+
+[HKEY_CLASSES_ROOT\nova-cleaner\shell]
+
+[HKEY_CLASSES_ROOT\nova-cleaner\shell\open]
+
+[HKEY_CLASSES_ROOT\nova-cleaner\shell\open\command]
+@="\"C:\\Users\\Solar\\Desktop\\Nova Project\\Nova-Desktop\\Products\\Nova.Cleaner\\nova-cleaner-protocol.bat\" \"%1\"" 

@@ -1,0 +1,15 @@
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.GameMode.Presets.csproj.AssemblyReference.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.GameMode.Presets.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.GameMode.Presets.AssemblyInfoInputs.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.GameMode.Presets.csproj.CoreCompileInputs.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.GameMode.Presets.sourcelink.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.GameMode.Presets.AssemblyInfo.cs
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Resources\GameDetector.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.GameMode.Presets.deps.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.GameMode.Presets.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.GameMode.Presets.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.Gam.3F72908E.Up2Date
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.GameMode.Presets.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\refint\Nova.GameMode.Presets.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\Nova.GameMode.Presets.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Presets\Debug\ref\Nova.GameMode.Presets.dll

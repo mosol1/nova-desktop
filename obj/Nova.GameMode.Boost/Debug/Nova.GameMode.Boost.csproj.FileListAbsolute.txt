@@ -1,0 +1,15 @@
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Resources\EmptyStandbyList.exe
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Resources\Nova.GameBoost.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Resources\GameDetector.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.GameMode.Boost.deps.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.GameMode.Boost.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.GameMode.Boost.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\Nova.GameMode.Boost.csproj.AssemblyReference.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\Nova.GameMode.Boost.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\Nova.GameMode.Boost.csproj.CoreCompileInputs.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\Nova.GameMode.Boost.sourcelink.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\Nova.Gam.79FBD27B.Up2Date
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\Nova.GameMode.Boost.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\refint\Nova.GameMode.Boost.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\Nova.GameMode.Boost.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.GameMode.Boost\Debug\ref\Nova.GameMode.Boost.dll

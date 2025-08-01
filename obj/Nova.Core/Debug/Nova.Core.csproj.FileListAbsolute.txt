@@ -1,0 +1,17 @@
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.Core.deps.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.Core.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\bin\Debug\Nova.Core.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\Nova.Core.csproj.AssemblyReference.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\Nova.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\Nova.Core.csproj.CoreCompileInputs.cache
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\Nova.Core.sourcelink.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\Nova.Core.csproj.Up2Date
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\Nova.Core.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\refint\Nova.Core.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\Nova.Core.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\obj\Nova.Core\Debug\ref\Nova.Core.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\Nova.Core\bin\Debug\Nova.Core.deps.json
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\Nova.Core\bin\Debug\Nova.Core.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\Nova.Core\bin\Debug\Nova.Core.pdb
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\Nova.Core\bin\Debug\Nova.Shared.dll
+C:\Users\Solar\Desktop\Nova Project\Nova-Desktop\Nova.Core\bin\Debug\Nova.Shared.pdb
